@@ -1,0 +1,22 @@
+# Secrets - NEVER commit your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated data (keep the folder, not its contents)
+data/uploads/*
+!data/uploads/.gitkeep
+data/chroma_db/
+
+# Evaluation outputs
+evaluation/*_results.*
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
